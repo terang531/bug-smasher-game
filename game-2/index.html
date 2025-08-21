@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30秒チャレンジ！虫たたきゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>30秒チャレンジ！虫たたきゲーム</h1>
+    <div id="game-wrapper">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="gameOverScreen" class="hidden">
+            <h2>ゲームオーバー！</h2>
+            <p>あなたのスコア: <span id="finalScore">0</span></p>
+            <p id="highScoreMessage"></p>
+            <button id="playAgainButton">もう一度遊ぶ</button>
+        </div>
+    </div>
+    <div class="ui-container">
+        <p>スコア: <span id="score">0</span></p>
+        <p>ハイスコア: <span id="highScore">0</span></p>
+        <p>残り時間: <span id="timeLeft">30</span>秒</p>
+        <p>枠のサイズ: <span id="frameSize">50</span> (D: 小さく / F: 大きく)</p>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
